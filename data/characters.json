@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Maus",
+    "country": "Germany",
+    "tier": "X",
+    "type": "Heavy Tank",
+    "image": "https://media2.giphy.com/media/gtzMLa6KB4LAB1OIry/giphy-downsized-medium.gif"
+  },
+  {
+    "id": 2,
+    "name": "T-34-85",
+    "country": "USSR",
+    "tier": "VI",
+    "type": "Medium Tank",
+    "image": "https://i.redd.it/ipg77tw4qzid1.gif"
+  },
+  {
+    "id": 3,
+    "name": "AMX 13 90",
+    "country": "France",
+    "tier": "VIII",
+    "type": "Light Tank",
+    "image": "https://i.makeagif.com/media/10-12-2016/SsUXyn.gif"
+  },
+  {
+    "id": 4,
+    "name": "FV4005 Stage II",
+    "country": "UK",
+    "tier": "X",
+    "type": "Tank Destroyer",
+    "image": "https://media-wbp.wgcdn.co/media/filer_public/images/berserk.gif"
+  },
+  {
+    "id": 5,
+    "name": "Type 5 Heavy",
+    "country": "Japan",
+    "tier": "X",
+    "type": "Heavy Tank",
+    "image": "https://wxpcdn-cbprodretail.gcdn.co/dcont/images/O-Ho-GIF.width-800.gif"
+  },
+  {
+    "id": 6,
+    "name": "B-C 25 t AP",
+    "country": "France",
+    "tier": "IX",
+    "type": "Medium Tank",
+    "image": "https://i.makeagif.com/media/6-27-2016/G38vHY.gif"
+  }
+]
